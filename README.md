@@ -6,7 +6,7 @@
 
 Ships software with coding agents as part of the team: decomposing work for agents, writing specs and repository context, reviewing and testing AI-written code, and knowing when to take the keyboard back.
 
-> **Status**: scaffolded by `aicg org bootstrap-role`. The curriculum is not authored yet. Run `aicg org research` and `aicg org daily` to drive the autonomous fill-in loop.
+> **Status**: curriculum plan published 2026-12-01 — 8 modules + 3 projects (~206h) grounded in 30 live postings. Module 001 is drafted; modules 002-008 and projects are scheduled for subsequent autonomous content cycles. See [`CURRICULUM.md`](CURRICULUM.md) for the full scope and [`JOB_REQUIREMENTS.md`](JOB_REQUIREMENTS.md) for the evidence behind it.
 
 ## Layout
 
