@@ -2,7 +2,7 @@
 
 AI Workforce Curriculum · Level 20 · [learning](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-learning) · [solutions](https://github.com/ai-workforce-curriculum/ai-assisted-software-engineer-solutions)
 
-_Generated 2026-12-13 by `aicg org completeness`._
+_Generated 2026-12-27 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -16,7 +16,7 @@ _Generated 2026-12-13 by `aicg org completeness`._
 | Module | Status | Words | Chapters | Exercises | Quiz | Solutions |
 |---|---|---|---|---|---|---|
 | `mod-001-a-first-task-with-a-coding-agent` | ✅ Complete | 8,809 | 4 | 3 | — | 3/3 |
-| `mod-002-writing-briefs-and-spec-driven-delegation` | ✅ Complete | 28,803 | 5 | 4 | — | 4/4 |
+| `mod-002-writing-briefs-and-spec-driven-delegation` | ✅ Complete | 28,807 | 5 | 4 | — | 4/4 |
 | `mod-003-reviewing-ai-generated-code` | ✅ Complete | 34,713 | 7 | 4 | — | 4/4 |
 | `mod-004-repository-level-context` | ✅ Complete | 24,385 | 7 | 4 | — | 4/4 |
 | `mod-005-decomposing-larger-work-for-agents` | ✅ Complete | 28,600 | 6 | 3 | — | 3/3 |
