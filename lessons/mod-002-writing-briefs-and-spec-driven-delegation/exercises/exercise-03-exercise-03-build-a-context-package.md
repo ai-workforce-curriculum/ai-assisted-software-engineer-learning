@@ -12,6 +12,7 @@ A pack that is never referenced is worse than no pack at all — it is a second 
 
 - [Chapter 02 — The Reusable Context Package](../02-the-reusable-context-package.md). This exercise is the hands-on pair to that chapter; you'll be applying the bootstrap pass and the maintenance loop directly.
 - [Chapter 01 — Scaling the Brief](../01-scaling-the-brief.md) is helpful but not required. If you haven't read it, you can still complete the exercise.
+- [Chapter 04 — Five brief failure modes](../04-five-brief-failure-modes.md) is a support reference for step 3. The review step turns on distinguishing a *pack gap* ("the pack never said to use `httpx`") from a *brief problem* ("the brief forgot to say don't touch the tests"). Chapter 04 is the taxonomy for the second half of that distinction — without it, every agent miss looks like a pack gap and the exercise's whole point collapses.
 - **A note on scope.** Mod-004 (`../../mod-004-repository-level-context/`) is the fuller treatment of repository-level context later in the curriculum — custom skills, slash commands, hooks, harness integration. This exercise is the *writing discipline* — the content and the habit. Mod-004 is the *harness-integration layer* on top of that content. Do not conflate them. If you find yourself wanting to configure hooks here, note it as a mod-004 item and move on.
 
 ## Problem statement
